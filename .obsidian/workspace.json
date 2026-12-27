@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20261002_五渔村/热那亚和五渔村.md",
+                "file": "20261102_维也纳/死亡在维也纳.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "热那亚和五渔村"
+              "title": "死亡在维也纳"
             }
           }
         ],
@@ -191,6 +194,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-leaflet-plugin:打开 Leaflet 地图": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -200,27 +204,32 @@
       "bases:新建数据库": false
     }
   },
-  "active": "bfe429a1c49dd591",
+  "active": "574715af95f38f8d",
   "lastOpenFiles": [
-    "未命名",
-    "20261002_五渔村/pictures/多里亚-图尔西宫（Palazzo Doria-Tursi）.png",
+    "20251227_北欧/北欧冬日（2).md",
+    "20251227_北欧/北欧冬日（1）.md",
+    "20260119_雅典/雅典遗踪.md",
+    "20260620_瑞士/一千张瑞士明信片（1）.md",
+    "20261102_维也纳/pictures/美景宫（Schloss Belvedere）.jpg",
+    "20261102_维也纳/死亡在维也纳.md",
+    "20261102_维也纳/pictures/列奥波多博物馆（The Leopold Museum）.jpg",
+    "20261102_维也纳/pictures/斐迪南大公遇刺服装.jpg",
+    "20261102_维也纳/pictures/奥地利帝国皇冠（Österreichische Kaiserkrone）.jpg",
+    "20261102_维也纳/pictures/维也纳帝国马车博物馆（Imperial Carriage Museum Vienna）.jpg",
+    "20261102_维也纳/pictures/巴别塔（The Tower of Babel）.jpg",
+    "20261102_维也纳/pictures/威伦多夫的维纳斯（Venus of Willendorf）.jpg",
+    "20261102_维也纳/pictures/皇家狩猎与军械部（Hofjagd- und Rüstkammer）.jpg",
+    "20261102_维也纳/pictures/维也纳歌剧院（Vienna State Opera）.jpg",
+    "20261102_维也纳/pictures/皇家墓穴（Kaisergruft）.jpg",
+    "20260620_瑞士/一千张瑞士明信片（2）.md",
     "20261002_五渔村/热那亚和五渔村.md",
-    "20261002_五渔村/pictures/热那亚（Genoa）.png",
-    "20261002_五渔村/pictures/Vernazza.png",
-    "20261002_五渔村/pictures/Monterosso.png",
-    "20261002_五渔村/pictures/莱万托（Levanto）.png",
+    "20261102_维也纳/pictures",
+    "20261102_维也纳",
     "20260320_都灵之马/都灵之马.md",
     "20261002_五渔村/pictures",
     "20261002_五渔村",
-    "20260320_都灵之马/pictures/都灵埃及博物馆.png",
-    "20260320_都灵之马/pictures/明永乐青花抱月瓶.png",
-    "20260320_都灵之马/pictures/东方博物馆（Museo di Arte Orientale）.png",
-    "20260320_都灵之马/pictures/都灵裹尸布.png",
-    "20260320_都灵之马/pictures/Parlamento Subalpino.png",
     "20260320_都灵之马/pictures",
     "20260320_都灵之马",
-    "20260620_瑞士/一千张瑞士明信片（2）.md",
-    "20260620_瑞士/一千张瑞士明信片（1）.md",
     "20260620_瑞士/一千张瑞士明信片.md",
     "20260620_瑞士/图片",
     "未命名.base",
@@ -229,12 +238,7 @@
     "desktop.ini",
     "20260420_布拉格/春天的布拉格.md",
     "20260620_瑞士/desktop.ini",
-    "20260620_瑞士",
     "20260302_柏林/柏林.md",
-    "20260526_波兰/图片",
-    "20260119_雅典/雅典遗踪.md",
-    "20251227_北欧/北欧冬日（2).md",
-    "20251227_北欧/北欧冬日（1）.md",
     "20260420_布拉格/attachments/地图标记.md",
     "20251108_罗马/罗马假日（3）.md",
     "20260302_柏林/attachments/地图标记.md",
